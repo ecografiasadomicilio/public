@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecografías a Domicilio | Diagnóstico por Imágenes — Turnos por WhatsApp</title>
+  <meta
+    name="description"
+    content="Servicio profesional de ecografías y Eco Doppler a domicilio con equipos portátiles de alta definición e informe médico en el acto. Solicitá tu turno por WhatsApp."
+  />
+
+  <!-- Logo Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/logo-marca.jpg" />
+
+  <!-- Google Fonts: Fraunces (Editorial Serif) + Plus Jakarta Sans (Clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Inicio">
+        <span class="brand-logo-wrap">
+          <img
+            src="assets/logo-marca.jpg"
+            alt="Logo del servicio de ecografías a domicilio"
+            class="brand-logo-img"
+            width="46"
+            height="46"
+          />
+        </span>
+        <span class="brand-text">
+          <strong class="brand-name">Ecografías a Domicilio</strong>
+          <span class="brand-sub">Diagnóstico por Imágenes</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="#profesional">El profesional</a>
+        <a href="#estudios">Estudios</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="availability-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Turnos hoy
+        </span>
+        <a
+          href="#"
+          class="btn btn-whatsapp btn-sm js-wa-link"
+          data-wa-message="Hola! Quiero consultar disponibilidad y precios para una ecografía a domicilio."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42Zm-8.46 18.33h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.89-9.91 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+          </svg>
+          <span>Pedir turno</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <nav class="nav-mobile" id="mobileNav" aria-label="Menú móvil">
+      <a href="#profesional">El profesional</a>
+      <a href="#estudios">Estudios disponibles</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#preguntas">Preguntas frecuentes</a>
+      <a
+        href="#"
+        class="btn btn-whatsapp js-wa-link"
+        data-wa-message="Hola! Quiero consultar disponibilidad para una ecografía a domicilio."
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Solicitar turno por WhatsApp
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Médicos especialistas · Atención en el día
+          </div>
+
+          <h1 class="hero-title">
+            Ecografías de alta precisión, <em>sin salir de tu casa.</em>
+          </h1>
+
+          <p class="hero-lead">
+            Llevamos tecnología ecográfica portátil de última generación directamente a tu hogar.
+            Ideal para adultos mayores, embarazadas, pacientes en reposo o quienes valoran la
+            rapidez sin salas de espera.
+          </p>
+
+          <div class="hero-cta-group">
+            <a
+              href="#"
+              class="btn btn-whatsapp btn-lg js-wa-link"
+              data-wa-message="Hola! Quiero solicitar un turno para una ecografía a domicilio. ¿Qué disponibilidad tienen?"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42Zm-8.46 18.33h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.89-9.91 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+              </svg>
+              <span>Solicitar turno por WhatsApp</span>
+            </a>
+
+            <a href="#estudios" class="btn btn-outline btn-lg">
+              Ver estudios disponibles
+            </a>
+          </div>
+
+          <ul class="hero-checks" aria-label="Ventajas principales">
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M4.5 10.5l3.5 3.5 7.5-8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Informe e imágenes en el acto
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M4.5 10.5l3.5 3.5 7.5-8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Equipos HD con Doppler color
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M4.5 10.5l3.5 3.5 7.5-8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Factura para reintegro
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img
+              src="assets/hero-ecografia.jpg"
+              alt="Médica especialista realizando una ecografía a domicilio con equipo portátil de alta definición"
+              width="800"
+              height="600"
+              loading="eager"
+            />
+          </div>
+
+          <div class="floating-card floating-card--top">
+            <div class="rating-stars" aria-hidden="true">★★★★★</div>
+            <div>
+              <strong>4.9 / 5 de calificación</strong>
+              <span>+1.200 familias atendidas</span>
+            </div>
+          </div>
+
+          <div class="floating-card floating-card--bottom">
+            <span class="floating-avatar">
+              <img
+                src="assets/doctor-perfil.jpg"
+                alt="Médico especialista en ecografías a domicilio"
+                width="44"
+                height="44"
+              />
+            </span>
+            <div>
+              <strong>Atención médica directa</strong>
+              <span>WhatsApp: <span class="js-wa-display">376 511-4616</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHATSAPP QUICK BOOKING BAR ================= -->
+    <section class="quick-quote-section" aria-labelledby="quick-quote-title">
+      <div class="container">
+        <div class="quick-quote-card">
+          <div class="quick-quote-header">
+            <div>
+              <span class="section-tag">Cotización y turno rápido</span>
+              <h2 id="quick-quote-title">Armá tu consulta y te respondemos por WhatsApp</h2>
+            </div>
+            <p class="quick-quote-note">
+              Sin formularios largos ni esperas telefónicas. Elegí el estudio y abrimos tu chat listo para enviar.
+            </p>
+          </div>
+
+          <form class="quick-quote-form" id="waBuilderForm">
+            <div class="form-field">
+              <label for="studySelect">¿Qué ecografía necesitás?</label>
+              <select id="studySelect" name="study">
+                <option value="Ecografía Abdominal / Hepatobiliar">Ecografía Abdominal / Hepatobiliar</option>
+                <option value="Eco Doppler Vascular (Arterial o Venoso)">Eco Doppler Vascular (Arterial o Venoso)</option>
+                <option value="Ecografía Renal y Vesicoprostática">Ecografía Renal y Vesicoprostática</option>
+                <option value="Ecografía Obstétrica / Embarazo">Ecografía Obstétrica / Embarazo</option>
+                <option value="Ecografía Tiroidea / Cuello">Ecografía Tiroidea / Cuello</option>
+                <option value="Ecografía de Partes Blandas / Musculoesquelética">Ecografía de Partes Blandas / Articular</option>
+                <option value="Ecografía Ginecológica / Pelviana">Ecografía Ginecológica / Pelviana</option>
+                <option value="Ecografía Pediátrica">Ecografía Pediátrica</option>
+                <option value="Otro estudio (tengo orden médica)">Otro estudio / Tengo orden médica</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="zoneInput">Barrio o localidad</label>
+              <input
+                type="text"
+                id="zoneInput"
+                name="zone"
+                placeholder="Ej: Centro, tu barrio o localidad..."
+                autocomplete="address-level2"
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="urgencySelect">¿Para cuándo?</label>
+              <select id="urgencySelect" name="urgency">
+                <option value="lo antes posible (hoy o mañana)">Lo antes posible (Hoy / Mañana)</option>
+                <option value="esta semana">Esta semana</option>
+                <option value="consultar valor y preparación">Solo consultar valor y preparación</option>
+              </select>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn btn-whatsapp btn-lg btn-block">
+                <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42Zm-8.46 18.33h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.89-9.91 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+                </svg>
+                <span>Enviar por WhatsApp</span>
+              </button>
+            </div>
+          </form>
+
+          <div class="message-preview" aria-live="polite">
+            <span class="preview-label">Vista previa del mensaje:</span>
+            <span class="preview-text" id="waMessagePreview"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DOCTOR PROFILE ================= -->
+    <section class="section section--tinted doctor-section" id="profesional">
+      <div class="container">
+        <div class="doctor-card">
+          <div class="doctor-media">
+            <div class="doctor-portrait-ring">
+              <img
+                src="assets/doctor-perfil.jpg"
+                alt="Médico especialista a cargo del servicio de ecografías a domicilio"
+                class="doctor-portrait-img"
+                width="360"
+                height="360"
+                loading="lazy"
+              />
+            </div>
+            <div class="doctor-verified-pill">
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M4.5 10.5l3.5 3.5 7.5-8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Médico Especialista en Imágenes
+            </div>
+          </div>
+
+          <div class="doctor-info">
+            <span class="section-tag">Profesional a cargo</span>
+            <h2 class="section-title">Atención médica directa, cálida y con respaldo profesional</h2>
+            <p class="doctor-bio">
+              Cuando solicitás una ecografía en tu hogar, recibís atención médica personalizada
+              desde el primer contacto por WhatsApp hasta la entrega del informe. Cada estudio se
+              realiza con dedicación, explicando con claridad cada paso para brindarte tranquilidad
+              a vos y a tu familia.
+            </p>
+
+            <ul class="doctor-highlights">
+              <li>
+                <strong>Diagnóstico preciso en domicilio</strong>
+                <span>Equipos portátiles de alta definición y tecnología Doppler color.</span>
+              </li>
+              <li>
+                <strong>Informe médico en el momento</strong>
+                <span>Entrega inmediata con imágenes listas para presentar a tu médico tratante.</span>
+              </li>
+              <li>
+                <strong>Trato cercano y puntualidad</strong>
+                <span>Coordinación directa sin intermediarios ni esperas innecesarias.</span>
+              </li>
+            </ul>
+
+            <div class="doctor-cta">
+              <a
+                href="#"
+                class="btn btn-whatsapp btn-lg js-wa-link"
+                data-wa-message="Hola Doctor! Quiero consultar disponibilidad para coordinar una ecografía a domicilio."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42Zm-8.46 18.33h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.89-9.91 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+                </svg>
+                <span>Escribir al <span class="js-wa-display">376 511-4616</span></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES / STUDIES ================= -->
+    <section class="section" id="estudios">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">Estudios disponibles</span>
+            <h2 class="section-title">Ecografías generales, obstétricas y Doppler color a domicilio</h2>
+          </div>
+          <p class="section-desc">
+            Seleccioná el estudio que necesitás para consultar directamente por WhatsApp. También
+            podés enviarnos una foto de tu orden médica.
+          </p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filtrar estudios por categoría">
+          <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">
+            Todos los estudios
+          </button>
+          <button type="button" class="filter-tab" data-filter="generales" role="tab" aria-selected="false">
+            Generales
+          </button>
+          <button type="button" class="filter-tab" data-filter="doppler" role="tab" aria-selected="false">
+            Eco Doppler
+          </button>
+          <button type="button" class="filter-tab" data-filter="mujer" role="tab" aria-selected="false">
+            Embarazo y Mujer
+          </button>
+          <button type="button" class="filter-tab" data-filter="especiales" role="tab" aria-selected="false">
+            Partes Blandas y Pediatría
+          </button>
+        </div>
+
+        <div class="studies-grid" id="studiesGrid">
+          <!-- Card 1 -->
+          <article class="study-card" data-category="generales">
+            <div class="study-card-top">
+              <span class="study-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3a7 7 0 0 0-7 7c0 4 3 7 7 11 4-4 7-7 7-11a7 7 0 0 0-7-7Z"/>
+                  <path d="M9.5 10.5a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0"/>
+                </svg>
+              </span>
+              <span class="prep-badge">Ayuno 6-8 hs</span>
+            </div>
+            <h3>Abdominal y Hepatobiliar</h3>
+            <p>Evaluación detallada de hígado, vesícula, vías biliares, páncreas, bazo y grandes vasos abdominales.</p>
+            <a
+              href="#"
+              class="study-link js-wa-link"
+              data-wa-message="Hola! Quiero consultar disponibilidad y valor para una Ecografía Abdominal / Hepatobiliar a domicilio."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar este estudio <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="study-card" data-category="doppler">
+            <div class="study-card-top">
+              <span class="study-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                </svg>
+              </span>
+              <span class="prep-badge prep-badge--easy">Sin preparación</span>
+            </div>
+            <h3>Eco Doppler Vascular</h3>
+            <p>Estudio arterial y venoso de miembros inferiores, superiores y vasos de cuello con tecnología Doppler color.</p>
+            <a
+              href="#"
+              class="study-link js-wa-link"
+              data-wa-message="Hola! Quiero consultar disponibilidad y valor para un Eco Doppler Vascular a domicilio."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar este estudio <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="study-card" data-category="generales">
+            <div class="study-card-top">
+              <span class="study-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 5c-3 0-5 2.5-5 6.5S6 19 9 19c1.5 0 2-1.5 2-4s-.5-4-2-4"/>
+                  <path d="M15 5c3 0 5 2.5 5 6.5S18 19 15 19c-1.5 0-2-1.5-2-4s.5-4 2-4"/>
+                </svg>
+              </span>
+              <span class="prep-badge">Retención urinaria</span>
+            </div>
+            <h3>Renal y Vesicoprostática</h3>
+            <p>Diagnóstico de riñones, vías urinarias, vejiga y próstata. Ideal para controles urológicos y litiasis.</p>
+            <a
+              href="#"
+              class="study-link js-wa-link"
+              data-wa-message="Hola! Quiero consultar disponibilidad y valor para una Ecografía Renal / Vesicoprostática a domicilio."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar este estudio <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="study-card" data-category="mujer">
+            <div class="study-card-top">
+              <span class="study-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+                </svg>
+              </span>
+              <span class="prep-badge prep-badge--easy">Sin preparación</span>
+            </div>
+            <h3>Obstétrica y Embarazo</h3>
+            <p>Seguimiento prenatal en la calma de tu casa: crecimiento fetal, líquido amniótico y Doppler obstétrico.</p>
+            <a
+              href="#"
+              class="study-link js-wa-link"
+              data-wa-message="Hola! Quiero consultar disponibilidad y valor para una Ecografía Obstétrica a domicilio."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar este estudio <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="study-card" data-category="generales">
+            <div class="study-card-top">
+              <span class="study-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="4"/>
+                  <path d="M6 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/>
+                </svg>
+              </span>
+              <span class="prep-badge prep-badge--easy">Sin preparación</span>
+            </div>
+            <h3>Tiroides y Cuello</h3>
+            <p>Estudio de glándula tiroides, paratiroides, glándulas salivales y cadenas ganglionares cervicales.</p>
+            <a
+              href="#"
+              class="study-link js-wa-link"
+              data-wa-message="Hola! Quiero consultar disponibilidad y valor para una Ecografía Tiroidea / de Cuello a domicilio."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar este estudio <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="study-card" data-category="especiales">
+            <div class="study-card-top">
+              <span class="study-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 4a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/>
+                  <path d="M16 7v4l3 4"/>
+                  <path d="M10 11l6-2"/>
+                  <path d="M12 14l-2 6"/>
+                  <path d="M6 16l4-2"/>
+                </svg>
+              </span>
+              <span class="prep-badge prep-badge--easy">Sin preparación</span>
+            </div>
+            <h3>Partes Blandas y Articular</h3>
+            <p>Diagnóstico de pared abdominal, hernias, desgarros musculares, tendones, hombro, rodilla y tejidos subcutáneos.</p>
+            <a
+              href="#"
+              class="study-link js-wa-link"
+              data-wa-message="Hola! Quiero consultar disponibilidad y valor para una Ecografía de Partes Blandas / Articular a domicilio."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar este estudio <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Card 7 -->
+          <article class="study-card" data-category="mujer">
+            <div class="study-card-top">
+              <span class="study-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M12 8v8"/>
+                  <path d="M8 12h8"/>
+                </svg>
+              </span>
+              <span class="prep-badge">Vejiga llena</span>
+            </div>
+            <h3>Ginecológica / Pelviana</h3>
+            <p>Control uterino y anexial en total privacidad, confort y con el máximo cuidado profesional.</p>
+            <a
+              href="#"
+              class="study-link js-wa-link"
+              data-wa-message="Hola! Quiero consultar disponibilidad y valor para una Ecografía Ginecológica / Pelviana a domicilio."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar este estudio <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Card 8 -->
+          <article class="study-card" data-category="especiales">
+            <div class="study-card-top">
+              <span class="study-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M9 10h.01"/>
+                  <path d="M15 10h.01"/>
+                  <path d="M9.5 15a3.5 3.5 0 0 0 5 0"/>
+                </svg>
+              </span>
+              <span class="prep-badge prep-badge--easy">Trato pediátrico</span>
+            </div>
+            <h3>Ecografía Pediátrica</h3>
+            <p>Estudios abdominales, renales o de caderas para bebés y niños en su entorno familiar, sin miedos ni llantos.</p>
+            <a
+              href="#"
+              class="study-link js-wa-link"
+              data-wa-message="Hola! Quiero consultar disponibilidad y valor para una Ecografía Pediátrica a domicilio."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar este estudio <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+
+        <div class="order-banner">
+          <div>
+            <strong>¿Tu orden médica solicita otro estudio o más de una ecografía?</strong>
+            <p>Envianos una foto de la orden por WhatsApp y te confirmamos al instante.</p>
+          </div>
+          <a
+            href="#"
+            class="btn btn-whatsapp js-wa-link"
+            data-wa-message="Hola! Tengo una orden médica y me gustaría enviarles una foto para consultar presupuesto y turno a domicilio."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Enviar orden por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY US / BENEFITS ================= -->
+    <section class="section section--tinted" id="beneficios">
+      <div class="container benefits-grid">
+        <div class="benefits-visual">
+          <div class="benefits-image-wrap">
+            <img
+              src="assets/equipo-portatil.jpg"
+              alt="Equipo de ecografía portátil de última generación preparado para una consulta domiciliaria"
+              width="760"
+              height="570"
+              loading="lazy"
+            />
+          </div>
+          <div class="equipment-caption">
+            <span class="caption-badge">Tecnología Portátil HD</span>
+            <p>
+              Utilizamos ecógrafos digitales portátiles con transductores multifrecuencia y Doppler
+              color: <strong>la misma nitidez diagnóstica que en un centro de imágenes</strong>, en
+              la comodidad de tu casa.
+            </p>
+          </div>
+        </div>
+
+        <div class="benefits-content">
+          <span class="section-tag">Pensado para vos y tu familia</span>
+          <h2 class="section-title">Diagnóstico confiable sin el estrés de los traslados</h2>
+          <p class="section-desc">
+            Acompañamos cada visita con rigor médico y calidez humana para que el estudio sea una
+            experiencia tranquila y resolutiva.
+          </p>
+
+          <div class="benefit-cards">
+            <div class="benefit-item">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                  <polyline points="9 22 9 12 15 12 15 22"/>
+                </svg>
+              </div>
+              <h3>Ideal para movilidad reducida</h3>
+              <p>Evitá traslados complejos, ambulancias o largas filas para adultos mayores y pacientes post-operatorios.</p>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M9 12l2 2 4-4"/>
+                </svg>
+              </div>
+              <h3>Bioseguridad y privacidad</h3>
+              <p>Menor exposición a contagios en salas de espera y protocolos estrictos de desinfección entre cada visita.</p>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                </svg>
+              </div>
+              <h3>Informe médico en el acto</h3>
+              <p>Entregamos el informe firmado y las imágenes en el momento (en formato PDF por WhatsApp e impreso si lo necesitás).</p>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                  <line x1="9" y1="9" x2="9.01" y2="9"/>
+                  <line x1="15" y1="9" x2="15.01" y2="9"/>
+                </svg>
+              </div>
+              <h3>Atención médica sin apuros</h3>
+              <p>Médicos especialistas matriculados que explican cada paso con claridad y dedican el tiempo que el paciente merece.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="section section--sand" id="como-funciona">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-tag">Simple y rápido</span>
+          <h2 class="section-title">Cómo funciona en 3 pasos</h2>
+          <p class="section-desc">
+            Desde tu primer mensaje hasta tener el informe en tus manos, todo está diseñado para ser
+            ágil y transparente.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <h3>Escribinos por WhatsApp</h3>
+            <p>
+              Indicanos qué estudio necesitás (o mandanos foto de la orden médica) y tu barrio. Te
+              informamos el valor exacto y las indicaciones de preparación.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <h3>Coordinamos día y horario</h3>
+            <p>
+              Elegimos juntos la franja horaria más cómoda para vos o tu familiar. Contamos con
+              turnos prioritarios en el mismo día para urgencias.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <h3>Estudio e informe en el acto</h3>
+            <p>
+              Realizamos la ecografía en tu domicilio con total tranquilidad y te entregamos el
+              informe médico firmado junto con las imágenes al finalizar.
+            </p>
+          </article>
+        </div>
+
+        <div class="steps-cta">
+          <a
+            href="#"
+            class="btn btn-whatsapp btn-lg js-wa-link"
+            data-wa-message="Hola! Quiero coordinar una ecografía a domicilio. ¿Me pasan disponibilidad y valores?"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42Zm-8.46 18.33h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.89-9.91 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+            </svg>
+            <span>Agendar mi ecografía por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= METRICS & TESTIMONIALS ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="metrics-bar" aria-label="Indicadores de confianza">
+          <div class="metric-item">
+            <strong>+1.200</strong>
+            <span>Estudios realizados en domicilio</span>
+          </div>
+          <div class="metric-item">
+            <strong>&lt; 15 min</strong>
+            <span>Respuesta promedio por WhatsApp</span>
+          </div>
+          <div class="metric-item">
+            <strong>100%</strong>
+            <span>Médicos especialistas matriculados</span>
+          </div>
+          <div class="metric-item">
+            <strong>En el acto</strong>
+            <span>Entrega de informe e imágenes</span>
+          </div>
+        </div>
+
+        <div class="section-header section-header--center testimonials-head">
+          <span class="section-tag">Experiencias reales</span>
+          <h2 class="section-title">Lo que dicen las familias que confían en nosotros</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <div class="rating-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p>
+              “Mi papá tiene 84 años y moverlo a una clínica era una odisea. Les escribí por
+              WhatsApp a la mañana y esa misma tarde vino el doctor. Excelente trato, súper puntual
+              y nos dejó el informe del Doppler en el momento.”
+            </p>
+            <footer>
+              <strong>María Eugenia R.</strong>
+              <span>Eco Doppler venoso para su papá</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <div class="rating-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p>
+              “Me indicaron reposo absoluto en el séptimo mes de embarazo y necesitaba un control
+              urgente. Poder hacer la ecografía en mi cama, con mi pareja al lado y con una calidad
+              de imagen increíble, nos dio muchísima paz.”
+            </p>
+            <footer>
+              <strong>Camila F.</strong>
+              <span>Ecografía obstétrica a domicilio</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <div class="rating-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p>
+              “Muy ágil todo desde el primer WhatsApp. Me enviaron el presupuesto claro, las
+              indicaciones de ayuno y hasta la factura para presentar el reintegro en mi obra
+              social. Totalmente recomendables.”
+            </p>
+            <footer>
+              <strong>Martín G.</strong>
+              <span>Ecografía abdominal y renal</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section section--tinted" id="preguntas">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <span class="section-tag">Preguntas frecuentes</span>
+          <h2 class="section-title">Resolvemos tus dudas antes de agendar</h2>
+          <p class="section-desc">
+            Si tenés alguna consulta específica sobre la preparación o la zona de cobertura,
+            escribinos directamente y te asesoramos al instante.
+          </p>
+          <a
+            href="#"
+            class="btn btn-outline js-wa-link"
+            data-wa-message="Hola! Tengo una consulta antes de agendar una ecografía a domicilio."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Hacer otra consulta por WhatsApp
+          </a>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>¿Necesito una orden médica para hacerme la ecografía?</summary>
+            <div class="faq-answer">
+              <p>
+                Es recomendable contar con la orden médica para realizar exactamente el estudio que
+                indicó tu profesional (y para gestionar reintegros). Si todavía no la tenés o es un
+                control particular, escribinos por WhatsApp y te orientamos.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Cuánto tarda la entrega del informe y las imágenes?</summary>
+            <div class="faq-answer">
+              <p>
+                El informe médico redactado y firmado junto con las imágenes diagnósticas se
+                entregan <strong>en el acto</strong> al finalizar el estudio, tanto en formato
+                digital (PDF por WhatsApp o email) como impreso si lo solicitás.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿La precisión del equipo portátil es igual a la de un centro médico?</summary>
+            <div class="faq-answer">
+              <p>
+                Sí. Trabajamos con ecógrafos digitales portátiles de alta gama con tecnología
+                Doppler color y transductores específicos para cada área, garantizando diagnósticos
+                precisos y confiables para tu médico de cabecera.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Qué medios de pago aceptan? ¿Emiten factura para reintegro?</summary>
+            <div class="faq-answer">
+              <p>
+                Aceptamos transferencia bancaria, Mercado Pago, tarjetas de débito/crédito y
+                efectivo. Emitimos factura oficial para que puedas gestionar el reintegro en tu obra
+                social o prepaga.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿Qué preparación requiere cada estudio?</summary>
+            <div class="faq-answer">
+              <p>
+                Depende del tipo de ecografía: por ejemplo, la abdominal requiere 6 a 8 horas de
+                ayuno, la renal/vesical requiere retención de orina, mientras que tiroides, partes
+                blandas y Doppler vascular no requieren preparación. Al agendar por WhatsApp te
+                enviamos las instrucciones exactas.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>¿En qué días, horarios y zonas realizan visitas?</summary>
+            <div class="faq-answer">
+              <p>
+                Atendemos de lunes a sábados de 08:00 a 20:00 hs, con disponibilidad de urgencias y
+                turnos en el día. Escribinos tu barrio por WhatsApp y confirmamos cobertura al
+                instante.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FINAL CTA BANNER ================= -->
+    <section class="section final-cta-section">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="final-cta-content">
+            <span class="cta-pill">Atención directa · Sin intermediarios</span>
+            <h2>¿Necesitás una ecografía a domicilio hoy?</h2>
+            <p>
+              Escribinos ahora por WhatsApp. Te pasamos el presupuesto sin compromiso, te indicamos
+              la preparación y coordinamos el horario que mejor se adapte a vos.
+            </p>
+            <div class="final-cta-actions">
+              <a
+                href="#"
+                class="btn btn-whatsapp btn-lg js-wa-link"
+                data-wa-message="Hola! Necesito coordinar una ecografía a domicilio. ¿Tienen disponibilidad?"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42Zm-8.46 18.33h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.89-9.91 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+                </svg>
+                <span>Hablar ahora por WhatsApp</span>
+              </a>
+              <span class="final-cta-hours">Lunes a Sábados · 08:00 a 20:00 hs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="brand">
+          <span class="brand-logo-wrap">
+            <img
+              src="assets/logo-marca.jpg"
+              alt="Logo del servicio de ecografías a domicilio"
+              class="brand-logo-img"
+              width="44"
+              height="44"
+            />
+          </span>
+          <span class="brand-text">
+            <strong class="brand-name">Ecografías a Domicilio</strong>
+            <span class="brand-sub">Diagnóstico por Imágenes</span>
+          </span>
+        </a>
+        <p>
+          Servicio médico de diagnóstico por imágenes domiciliario con tecnología portátil HD,
+          trato cálido e informes entregados en el acto.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Secciones</h4>
+        <ul>
+          <li><a href="#profesional">El profesional</a></li>
+          <li><a href="#estudios">Estudios disponibles</a></li>
+          <li><a href="#beneficios">Por qué elegirnos</a></li>
+          <li><a href="#como-funciona">Cómo funciona</a></li>
+          <li><a href="#preguntas">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacto directo</h4>
+        <ul>
+          <li>
+            <a
+              href="#"
+              class="js-wa-link"
+              data-wa-message="Hola! Quiero consultar por una ecografía a domicilio."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp: <span class="js-wa-display">376 511-4616</span>
+            </a>
+          </li>
+          <li>Horarios: Lunes a Sábados · 08:00 a 20:00 hs</li>
+          <li>Atención domiciliaria particular y con factura para reintegro</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear">2026</span> Servicio de Ecografías a Domicilio. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING WHATSAPP FAB ================= -->
+  <div class="wa-fab-wrapper">
+    <span class="wa-fab-tooltip">¿Necesitás turno? Escribinos</span>
+    <a
+      href="#"
+      class="wa-fab js-wa-link"
+      aria-label="Escribir por WhatsApp para pedir turno"
+      data-wa-message="Hola! Quiero consultar disponibilidad para una ecografía a domicilio."
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42Zm-8.46 18.33h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.89-9.91 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+      </svg>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
