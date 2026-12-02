@@ -631,6 +631,49 @@ select {
   border-radius: var(--radius-pill);
 }
 
+.doctor-licenses {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  width: 100%;
+}
+
+.license-chip {
+  background: var(--bg);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.9rem;
+  text-align: center;
+  min-width: 132px;
+}
+
+.license-chip small {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ink-subtle);
+  line-height: 1.25;
+}
+
+.license-chip strong {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-top: 0.15rem;
+}
+
+.doctor-subtitle {
+  margin: 0.85rem 0 0;
+  font-size: 0.95rem;
+  color: var(--brand-dark);
+  background: var(--brand-soft);
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--brand);
+}
+
 .doctor-bio {
   margin: 1.1rem 0 1.65rem;
   font-size: 0.98rem;
